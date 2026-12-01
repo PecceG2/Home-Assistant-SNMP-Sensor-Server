@@ -13,6 +13,7 @@
   "options": {
     "sysname": "Home Assistant",
     "community": "public",
+    "ipv6_source": "",
     "location": "",
     "name": "",
     "email": "",
@@ -23,6 +24,7 @@
   "schema": {
     "sysname": "str",
     "community": "str",
+    "ipv6_source": "str",
     "location": "str",
     "name": "str",
     "email": "str",
