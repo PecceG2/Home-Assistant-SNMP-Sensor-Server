@@ -33,6 +33,17 @@ email: rpi@me.com
 
 The community your SNMP monitor is looking for, eg `public`
 
+### Option: `ipv6_source`
+
+Leave empty to keep the default IPv4-only behavior. To enable IPv6, enter
+the poller's IPv6 address (for example `fd12:3456:789a::10`) or a narrow IPv6
+network in CIDR notation. A single address is treated as `/128`; `::/0`
+is not accepted. The existing community and read-only view are reused, and
+the IPv4 behavior and sensor OIDs are unchanged.
+
+Poll the Home Assistant host's IPv6 address on the configured host UDP port.
+Keep SNMPv2c on trusted networks: the community is not encrypted.
+
 ### Option `location`
 
 The SNMP location, eg `Home`
